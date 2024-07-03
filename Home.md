@@ -3,6 +3,7 @@ Welcome to the spdk-pf wiki!
 pureflash分布式存储的适配spdk bdev
 
 使用方法：
+
 1）设置pureflash的lib静态库路径以及头文件路径，假设PureFlash的编译路径为：/home/cocalele/PureFlash
 export LDFLAGS="-L/home/cocalele/PureFlash/build_deb/bin"
 export CFLAGS="-I/home/cocalele/PureFlash/common/include"
