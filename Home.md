@@ -14,11 +14,14 @@ export CFLAGS="-I/home/cocalele/PureFlash/common/include"
 
 export PFBD_ENV_VAR="-L=/home/cocalele/PureFlash/thirdParty/zookeeper/zookeeper-client/zookeeper-client-c/.libs/ -ls5common -lcurl -lzookeeper_mt -L/home/cocalele/PureFlash/thirdParty/zookeeper/zookeeper-client/zookeeper-client-c/.libs/ -lstdc++ -luuid -lrdmacm -libverbs"
 
-3）编译spdk
+3）编译spdk nvmf_tgt
+
 ./configure --with-pfbd
 
 4）创建pfbd卷
+
 使用spdk的脚本：./rpc.py bdev_pfbd_create test_v1 4096 /etc/pureflash/pf.conf
 
 5）删除pfbd卷
+
 使用spdk的脚本：./rpc.py bdev_pfbd_delete test_v1
